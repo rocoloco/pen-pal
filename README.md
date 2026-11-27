@@ -120,7 +120,4 @@ behind a VPN or a TLS proxy. Don't expose it to the internet as it is.
 
 ## Credits
 
-Built by José Rosario with Claude Code. Handwriting font: Caveat (SIL Open Font
-License). The Kindle modding community made all of this possible.
-
 [MIT license](LICENSE).
